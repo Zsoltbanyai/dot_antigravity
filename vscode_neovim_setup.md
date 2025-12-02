@@ -45,9 +45,11 @@ Leader key is set to **Space** (`<Space>`).
 | `<Space>/` | Find in files (Global Search) |
 | `<Space><Space>` | Quick Open (Files) |
 | `<Space>k` | Hover Info |
-| `<Space>gr` | Recent Files |
+| `<Space>gr` | Go to References |
 | `<Space>cf` | Format Document |
-| `gr` | Go to References |
+| `<Space>fe` | Show File in Explorer |
+| `gr` | Recent Files |
+| `gu` | Find Usages (References View) |
 
 ## 🛠️ Workflow Tips
 

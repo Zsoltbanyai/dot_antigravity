@@ -1,0 +1,10 @@
+asvetliakov.vscode-neovim
+catppuccin.catppuccin-vsc
+eamodio.gitlens
+esbenp.prettier-vscode
+mechatroner.rainbow-csv
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
+mvllow.rose-pine
+vscodevim.vim

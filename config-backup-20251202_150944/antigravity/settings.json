@@ -1,0 +1,13 @@
+{
+  "workbench.colorTheme": "Rosé Pine Dawn",
+  "editor.formatOnPaste": true,
+  "editor.lineNumbers": "relative",
+  "editor.cursorSurroundingLines": 3,
+  "workbench.editor.wrapTabs": true,
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "git.blame.editorDecoration.enabled": false,
+  "git.blame.statusBarItem.enabled": true,
+  "git.confirmSync": false
+}
